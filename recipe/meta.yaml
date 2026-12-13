@@ -3,7 +3,7 @@
 
 package:
   name: r-minty
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ebf6e05b64e97eef998a08b6a849f47af2e8ff1f8f11272c41cba050f15e5fa9
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
